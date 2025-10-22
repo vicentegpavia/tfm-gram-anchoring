@@ -1,0 +1,11 @@
+torch==2.1.*
+torchvision==0.16.*
+fvcore
+iopath
+timm==0.9.12
+einops
+matplotlib
+tqdm
+opencv-python
+pycocotools
+git+https://github.com/facebookresearch/detectron2.git
